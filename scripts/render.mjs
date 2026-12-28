@@ -572,14 +572,14 @@ function expandBreakdown(row,language) {
   const top=series.filter(([,v])=>v===Math.max(...series.map(pair=>pair[1])));
   const share=(100*top[0][1]/total).toFixed(1);
   const leader=top.length===1?top[0][0]:(ja?'同率最多':'Joint leaders');
-  const note=total.toLocaleString('en-GB')+' '+unit;
+  const note=total.toLocaleString(ja ? 'ja-JP' : 'en-US')+' '+unit;
   const prefix=/^quarter$/i.test(period)?'Q':period+' ';
   const rows=matrix.map((values,i)=>[prefix+(i+1),...values]);
   const peaks=rows.filter((_,i)=>totals[i]===peak).map(r=>r[0]);
   const high=peaks.length===1?peaks[0]:(ja?peaks.length+'期で同率':peaks.length+' periods tied');
   return [
-    ['T07',title,total.toLocaleString('en-GB'),unit,insight],
-    ['T10',ja?unit+'の推移':unit+' over time',high+' · '+peak.toLocaleString('en-GB')+(ja?'（最多）':' at peak'),period,unit,totals,note],
+    ['T07',title,total.toLocaleString(ja ? 'ja-JP' : 'en-US'),unit,insight],
+    ['T10',ja?unit+'の推移':unit+' over time',high+' · '+peak.toLocaleString(ja ? 'ja-JP' : 'en-US')+(ja?'（最多）':' at peak'),period,unit,totals,note],
     ['T08',ja?unit+'の内訳':unit+' by category',leader+' · '+share+'%',series,'pie',note],
     ['T12',ja?period+'別の内訳':unit+' by '+period.toLowerCase(),ja?'合計 '+note:note+' in total',unit,headers,rows],
   ];
