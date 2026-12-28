@@ -10,6 +10,18 @@ concurrency:
 permissions:
   contents: read
 jobs:
+  quick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate sample deck, layout data and JavaScript
+        run: |
+          python3 scripts/check-pptx.py gallery/gallery.pptx --slides 109
+          python3 -m json.tool gallery/source/samples.json > /dev/null
+          for script in scripts/*.mjs gallery/source/*.mjs; do node --check "$script"; done
   test:
     runs-on: macos-26-intel
     timeout-minutes: 20
