@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.log
+~$*.pptx
+preview-cache.json
+
+/local.json
+/output/
+/decks/
+*.key
+*.pptx
+!/gallery/gallery.pptx
+**/catalogue.json

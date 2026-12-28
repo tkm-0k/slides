@@ -1,0 +1,16 @@
+{
+  "name": "slide-skill",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@office-kit/pptx": "0.30.0",
+    "@office-kit/pptx-preview": "0.23.0",
+    "sharp": "0.35.6",
+    "skia-canvas": "4.0.2"
+  },
+  "scripts": {
+    "test": "node --test scripts/*.test.mjs"
+  }
+}

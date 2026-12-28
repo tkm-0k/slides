@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "title": "フリーダイビング / Freediving",
+  "sources": {
+    "sea": {
+      "title": "Freediver and sperm whale in the Azores",
+      "path": "assets/open-water.jpg",
+      "creator": "Vitaly Sokol (Will Falcon)",
+      "url": "https://commons.wikimedia.org/wiki/File:0b4a8510_by_vitaly_sokol-dbw5sol.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Slide-specific crops and tone overlays."
+    },
+    "pool": {
+      "title": "Freediving Competition Bi-Fins",
+      "path": "assets/pool.jpg",
+      "creator": "Jean-Marc Kuffer (jayhem)",
+      "url": "https://commons.wikimedia.org/wiki/File:Freediving_Competition_Bi-Fins_(3643603988).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized, with slide-specific crops and tone overlays."
+    }
+  },
+  "cover": {
+    "ja": {"text": "フリーダイビング", "subtitle": "海とプールから見る水中の世界"},
+    "en": {"text": "Freediving", "subtitle": "A view beneath the surface"},
+    "date": "2026-12-18",
+    "variants": {
+      "C01": {},
+      "C01-L": {"align": "left"},
+      "C02": {"photo": "sea", "mode": "dark"},
+      "C02-DL": {"photo": "sea", "mode": "dark", "align": "left"},
+      "C02-W": {"photo": "sea", "mode": "light"},
+      "C02-L": {"photo": "sea", "mode": "light", "align": "left"}
+    }
+  },
+  "groups": [
+    {
+      "layout": "D01",
+      "ja": {"label": "目次", "items": ["海とプール", "水中写真の見どころ", "写真展のアンケート"]},
+      "en": {"label": "Contents", "items": ["The ocean and the pool", "Underwater photography", "Exhibition survey"]},
+      "variants": {"D01": {}, "D01-A": {"active": 0}}
+    },
+    {
+      "layout": "D03",
+      "ja": {"text": "海とプール"},
+      "en": {"text": "The ocean and the pool"},
+      "variants": {"D03": {"mode": "dark"}, "D03-L": {}}
+    },
+    {
+      "layout": "T01",
+      "base": {"photo": "pool"},
+      "ja": {"title": "プールでのフリーダイビング", "text": "水面の下の\n二人のダイバー", "sub": "2009年、ロンドンの大会。\n選手の上にはセーフティー\nダイバーが写っている。"},
+      "en": {"title": "Freediving in the pool", "text": "Two divers\nbeneath the surface", "sub": "A London competition, 2009.\nA safety diver accompanies\nthe competitor."},
+      "variants": {"T01": {}, "T01-M": {"emphasis": "marker"}, "T01-R": {"emphasis": "red", "emphasisLines": [1], "ja": {"title": "写真を掲載する前に", "text": "公開する前に\n利用条件を確認する", "sub": "この大会写真はCC BY 2.0。\n撮影者名とライセンスを\n表示する。"}, "en": {"title": "Before publishing a photograph", "text": "Before publication\nCheck the licence", "sub": "This competition photo is CC BY 2.0.\nCredit its creator and licence."}}, "T01-B": {"emphasis": "black", "emphasisLines": [0], "photo": "sea", "ja": {"title": "海でのフリーダイビング", "text": "マッコウクジラと\n水中のダイバー", "sub": "アゾレス諸島で撮影された一枚。\n海の広がりが写っている。"}, "en": {"title": "Freediving in open water", "text": "A sperm whale\nand a freediver", "sub": "Photographed in the Azores.\nThe ocean fills the frame."}}},
+      "englishVariants": ["T01", "T01-M", "T01-R", "T01-B"]
+    },
+    {
+      "layout": "T02",
+      "base": {"photos": ["pool", "sea"]},
+      "ja": {"title": "海とプールの風景", "items": ["プール大会・ロンドン", "海・アゾレス諸島"]},
+      "en": {"title": "The pool and the sea", "items": ["Pool competition, London", "Open water, Azores"]},
+      "variants": {
+        "T02": {},
+        "T02-A": {"ja": {"text": "水域によって背景が変わる"}},
+        "T02-B": {"ja": {"details": ["タイルと水面の反射", "光の差す海とマッコウクジラ"]}},
+        "T02-AB": {"ja": {"text": "水域によって背景が変わる", "details": ["タイルと水面の反射", "光の差す海とマッコウクジラ"]}}
+      }
+    },
+    {
+      "layout": "T03",
+      "ja": {"title": "水中写真を見る視点", "items": ["背景に何が写っているか", "光はどこから差しているか", "ダイバーは画面のどこにいるか"]},
+      "en": {"title": "Reading an underwater photograph", "items": ["What is visible in the background?", "Where does the light come from?", "Where is the diver in the frame?"]},
+      "variants": {
+        "T03": {},
+        "T03-L": {"mode": "line"},
+        "T03-N": {"mode": "number", "ja": {"title": "写真展の準備", "items": ["写真を選ぶ", "撮影地を記録する", "キャプションを書く"]}},
+        "T03-C": {"mode": "check", "ja": {"title": "写真を掲載する前に", "items": ["撮影者を確認する", "撮影地を確認する", "利用条件を確認する"]}},
+        "T03-C-E": {"mode": "check", "emphasis": "first", "ja": {"title": "写真を掲載する前に", "items": ["撮影者を確認する", "撮影地を確認する", "利用条件を確認する"]}}
+      }
+    },
+    {
+      "layout": "T04",
+      "ja": {"title": "写真の見どころ", "items": ["背景　海やプール", "光　　水面からの反射", "構図　ダイバーの位置"], "text": "背景・光・構図から水中の風景が見える"},
+      "en": {"title": "What the photographs reveal", "items": ["Setting: the ocean or the pool", "Light: reflections at the surface", "Composition: the diver in the frame"], "text": "Three ways to read a photograph"},
+      "variants": {"T04": {}, "T04-M": {"emphasis": "marker"}},
+      "englishVariants": ["T04", "T04-M"]
+    },
+    {
+      "layout": "T05",
+      "ja": {"title": "写真展で見たいテーマ（人気順）", "text": "架空のアンケート・回答件数", "entries": [["海", 50], ["プール", 30], ["器材", 20], ["生き物", 15], ["大会", 10], ["風景", 5]]},
+      "en": {"title": "Exhibition themes, ranked", "text": "Fictional survey, number of responses", "entries": [["Ocean", 50], ["Pool", 30], ["Gear", 20], ["Wildlife", 15], ["Events", 10], ["Scenery", 5]]},
+      "variants": {"T05": {}, "T05-R": {"ja": {"result": "海の写真への関心が最も高い"}}}
+    },
+    {
+      "layout": "T06",
+      "base": {"headers": ["2025", "2026"]},
+      "ja": {"title": "写真展のアンケート", "note": "架空のアンケート・回答件数", "rows": [["海", 35, 50], ["プール", 28, 30], ["器材", 15, 20]]},
+      "en": {"title": "Exhibition survey", "note": "Fictional survey, number of responses", "rows": [["Ocean", 35, 50], ["Pool", 28, 30], ["Gear", 15, 20]]},
+      "variants": {"T06": {}, "T06-R": {"focus": "row"}, "T06-C": {"focus": "cell"}}
+    },
+    {
+      "layout": "T07",
+      "base": {"value": "50"},
+      "ja": {"title": "写真展のアンケート", "unit": "件", "text": "海の写真を希望（架空のアンケート）"},
+      "en": {"title": "Exhibition survey", "unit": "votes", "text": "For ocean photographs (fictional survey)"},
+      "variants": {"T07": {}}
+    },
+    {
+      "layout": "T08",
+      "base": {"max": 60},
+      "ja": {"title": "写真展のアンケート", "text": "海の写真への関心が最も高い", "series": [["海", 50], ["プール", 30], ["器材", 20]], "note": "架空のアンケート・回答件数"},
+      "en": {"title": "Exhibition survey", "text": "Ocean photography led the survey", "series": [["Ocean", 50], ["Pool", 30], ["Gear", 20]], "note": "Fictional survey, number of responses"},
+      "variants": {
+        "T08": {},
+        "T08-V": {"mode": "column"},
+        "T08-P": {"mode": "pie", "ja": {"text": "半数が海の写真を希望", "note": "架空のアンケート", "chartAlt": "写真展のアンケート結果"}, "en": {"text": "Half chose ocean photography", "note": "Fictional survey", "chartAlt": "Exhibition survey results"}}
+      },
+      "englishVariants": ["T08", "T08-V", "T08-P"]
+    },
+    {
+      "layout": "T09",
+      "base": {"max": 60},
+      "ja": {"title": "写真展のアンケート", "text": "100件中50件が海の写真を希望", "series": [["海", 50], ["プール", 30], ["器材", 20]], "note": "架空のアンケート", "barTitle": "回答件数", "pieTitle": "構成比", "chartAlt": "写真展のアンケート結果"},
+      "en": {"title": "Exhibition survey", "text": "50 of 100 chose ocean photography", "series": [["Ocean", 50], ["Pool", 30], ["Gear", 20]], "note": "Fictional survey", "barTitle": "Responses", "pieTitle": "Share of responses", "chartAlt": "Exhibition survey results"},
+      "variants": {"T09": {}}
+    },
+    {
+      "layout": "T10",
+      "base": {"xRange": [1, 6], "yRange": [0, 60]},
+      "ja": {"title": "写真展のアンケート", "text": "ウェブ回答は半年で増加", "note": "架空のアンケート", "xLabel": "月", "yLabel": "回答件数", "datasets": [{"label": "ウェブ", "points": [[1, 15], [2, 20], [3, 26], [4, 25], [5, 36], [6, 48]]}, {"label": "会場", "points": [[1, 10], [2, 18], [3, 18], [4, 21], [5, 20], [6, 21]]}]},
+      "en": {"title": "Exhibition survey", "text": "Web responses increased over six months", "note": "Fictional survey", "xLabel": "Month", "yLabel": "Responses", "showValues": true, "datasets": [{"label": "Web", "points": [[1, 15], [2, 20], [3, 26], [4, 25], [5, 36], [6, 48]]}]},
+      "variants": {"T10": {}}
+    },
+    {
+      "layout": "T11",
+      "base": {"xRange": [0, 50], "yRange": [0, 180]},
+      "ja": {"title": "オンライン写真展", "text": "写真が多いギャラリーほど閲覧数が多い", "note": "架空の閲覧記録", "xLabel": "写真枚数", "yLabel": "閲覧数", "datasets": [{"label": "海", "points": [[8, 52], [16, 72], [20, 68], [29, 110], [44, 152], [37, 134]]}, {"label": "プール", "points": [[6, 24], [13, 38], [22, 60], [27, 87], [39, 117], [42, 105]]}]},
+      "en": {"title": "Online photo exhibition", "text": "Larger galleries received more views", "note": "Fictional viewing records", "xLabel": "Photo count", "yLabel": "Views", "datasets": [{"label": "Ocean", "points": [[8, 52], [16, 72], [20, 68], [29, 110], [44, 152], [37, 134]]}, {"label": "Pool", "points": [[6, 24], [13, 38], [22, 60], [27, 87], [39, 117], [42, 105]]}]},
+      "variants": {"T11": {}}
+    },
+    {
+      "layout": "T12",
+      "base": {"max": 100},
+      "ja": {"title": "写真展のアンケート", "text": "2026年はウェブ回答の伸びが大きい", "note": "架空のアンケート", "xLabel": "回答件数", "headers": ["ウェブ", "会場"], "rows": [["2024", 20, 35], ["2025", 35, 40], ["2026", 62, 38]]},
+      "en": {"title": "Exhibition survey", "text": "Web responses drove growth in 2026", "note": "Fictional survey", "xLabel": "Responses", "headers": ["Web", "Venue"], "rows": [["2024", 20, 35], ["2025", 35, 40], ["2026", 62, 38]]},
+      "variants": {"T12": {"showTotals": true}}
+    },
+    {
+      "layout": "T13",
+      "base": {"bins": [[0, 10, 3], [10, 20, 11], [20, 30, 24], [30, 40, 18], [40, 50, 9], [50, 60, 4]], "max": 30},
+      "ja": {"title": "オンライン写真展", "text": "閲覧時間は20秒台が最も多い", "note": "架空の閲覧記録", "xLabel": "閲覧時間（秒）", "yLabel": "閲覧件数"},
+      "en": {"title": "Online photo exhibition", "text": "The 20–30 second band had the most visits", "note": "Fictional viewing records", "xLabel": "Visit duration (s)", "yLabel": "Visits"},
+      "variants": {"T13": {"showValues": true}}
+    },
+    {
+      "layout": "T14",
+      "ja": {"title": "写真展までの予定", "text": "3か月かけて展示を準備する", "note": "架空の企画・工程順", "items": [["1月", "テーマ決定"], ["2月", "写真を選定"], ["3月前半", "解説を作成"], ["3月後半", "展示公開"]]},
+      "en": {"title": "Exhibition timetable", "text": "Three months to prepare the exhibition", "note": "Fictional plan, stages in order", "items": [["January", "Select themes"], ["February", "Choose photos"], ["Early March", "Write captions"], ["Late March", "Open exhibition"]]},
+      "variants": {"T14": {}}
+    },
+    {
+      "layout": "T15",
+      "ja": {"title": "写真を展示するまで", "text": "写真ごとの情報を整理して公開する", "items": ["写真を選ぶ", "撮影者を\n確認する", "利用条件を\n確認する", "解説を書く", "展示を公開"]},
+      "en": {"title": "From photograph to exhibit", "text": "Record each photograph’s details before publication", "items": ["Select\nphotos", "Identify\ncreators", "Check\nrights", "Write\ncaptions", "Publish"]},
+      "variants": {"T15": {}}
+    },
+    {
+      "layout": "U01",
+      "ja": {"text": "水面の下に、さまざまな風景がある"},
+      "en": {"text": "A different world beneath the surface"},
+      "englishVariants": ["U01", "U01-M", "U01-KR"],
+      "variants": {
+        "U01": {},
+        "U01-K": {"ja": {"lead": "水中写真を並べると", "text": "それぞれの水域の風景が見えてくる"}},
+        "U01-M": {"emphasis": "marker", "ja": {"lead": "写真を見るときは", "text": "背景にも目を向ける"}, "en": {"lead": "When reading a photograph", "text": "Look at the background"}},
+        "U01-KR": {"emphasis": "red", "ja": {"lead": "写真を公開する前に", "text": "利用条件を確認する"}, "en": {"lead": "Before sharing a photograph", "text": "Check the licence"}},
+        "U01-P": {"mode": "prose", "sourceIds": ["pool", "sea"], "ja": {"text": "", "lead": "海とプールでは、背景が変わる。", "paragraphs": ["ロンドンのプール大会では、タイルと水面の反射の間に、\n二人のダイバーが写っている。", "アゾレス諸島の海では、自然の光に照らされた\nマッコウクジラとダイバーが写っている。", "背景に目を向けると、写真の違いがよく分かる。"]}},
+        "U01-R": {"mode": "prose", "emphasis": "red", "sourceIds": ["pool", "sea"], "ja": {"text": "", "lead": "海とプールでは、背景が変わる。", "accentPrefix": "背景に目を向けると", "paragraphs": ["ロンドンのプール大会では、タイルと水面の反射の間に、\n二人のダイバーが写っている。", "アゾレス諸島の海では、自然の光に照らされた\nマッコウクジラとダイバーが写っている。", "背景に目を向けると、写真の違いがよく分かる。"]}}
+      }
+    },
+    {
+      "layout": "U02",
+      "base": {"photo": "sea"},
+      "ja": {"lead": "アゾレス諸島の海", "text": "海中の光と影"},
+      "en": {"lead": "The Azores", "text": "Light and shadow"},
+      "variants": {"U02": {}, "U02-D": {"mode": "dark"}, "U02-W": {"mode": "light"}, "U02-F": {"ja": {"lead": null, "text": null}}}
+    },
+    {
+      "layout": "U03",
+      "base": {"photo": "pool"},
+      "ja": {"lead": "2009年 ロンドンの大会", "text": "プールの風景"},
+      "en": {"lead": "London, 2009", "text": "In the pool"},
+      "variants": {"U03": {}, "U03-L": {"mode": "left"}},
+      "englishVariants": ["U03-L"]
+    },
+    {
+      "layout": "U04",
+      "ja": {"text": "同じ水中でも、風景は変わる？"},
+      "en": {"text": "How does the setting change the image?"},
+      "variants": {"U04": {}}
+    },
+    {
+      "layout": "U05",
+      "ja": {"items": ["水中の写真", "撮影地の情報"]},
+      "en": {"items": ["Photograph", "Location"]},
+      "variants": {"U05": {}, "U05-R": {"ja": {"text": "風景が伝わる展示"}}}
+    },
+    {
+      "layout": "U06",
+      "ja": {"items": ["写真の素材", "完成した展示"]},
+      "en": {"items": ["Raw photographs", "Finished exhibition"]},
+      "variants": {"U06": {}}
+    }
+  ]
+}
